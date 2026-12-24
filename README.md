@@ -22,7 +22,7 @@ Add the channel to `~/.config/guix/channels.scm`:
  (channel
   (name 'slackwise)
   (url "https://github.com/Slackwise/slackwise-guix-channel")
-  (branch "main"))
+  (branch "dev"))
  %default-channels)
 ```
 
