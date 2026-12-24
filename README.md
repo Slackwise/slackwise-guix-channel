@@ -37,15 +37,15 @@ modules such as `(slackwise packages kernel)` or
   scheduler and build-target tuning.
 - `slackwise/packages/tuning.scm` – rebuild selected packages with
   `-march=native`.
-- `scripts/deb2guix.py` – `update` refreshes versions and hashes from
+- `scripts/deb2guix.scm` – `update` refreshes versions and hashes from
   `debs.json`; `generate` creates an Electron or Chromium `.deb` package
   module.
 - `scripts/nix2guix.scm` – ports a Nixpkgs package using `guix import nix`,
   with a Nix evaluation fallback.
-- `scripts/proton-cachyos.sh` – installs CachyOS's prebuilt x86-64-v3 Proton.
+- `scripts/proton-cachyos.scm` – installs CachyOS's prebuilt x86-64-v3 Proton.
 
-Before publishing, run `scripts/deb2guix.py update` from a machine with
-Python and network access. The Discord and VS Code modules currently contain
+Before publishing, run `scripts/deb2guix.scm update` from a machine with
+Guile and network access. The Discord and VS Code modules currently contain
 placeholder versions and hashes until that updater is run.
 
 The machine-specific package definitions must be tuned and tested on the

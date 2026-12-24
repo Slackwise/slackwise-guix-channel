@@ -1,4 +1,4 @@
-;;; Version and hash are maintained by scripts/deb2guix.py.
+;;; Version and hash are maintained by scripts/deb2guix.scm.
 (define-module (slackwise packages vscode)
   #:use-module (guix gexp)
   #:use-module (guix packages)

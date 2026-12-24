@@ -12,8 +12,10 @@
 ## Repository conventions
 
 - Preserve the Guix module layout under `slackwise/packages/`.
-- Run `scripts/deb2guix.py update` before publishing updated `.deb` packages
+- Use Guile Scheme (`.scm`) for repository scripting. Do not add Python
+  scripts or other scripting-language implementations.
+- Run `scripts/deb2guix.scm update` before publishing updated `.deb` packages
   and verify the version and base32 hash.
 - Do not add placeholder versions or hashes to published package definitions.
-- Prefer the repository's package and script conventions over adding new
-  runtimes; Guile or Bash are appropriate for Guix-channel tooling.
+- Prefer the repository's package and script conventions and keep tooling
+  native to Guile.
